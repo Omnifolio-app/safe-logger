@@ -1,0 +1,50 @@
+{
+  "name": "@omnifolio/safe-logger",
+  "version": "1.0.0",
+  "description": "Secure logger that automatically masks PII, API keys, JWTs, and credit cards. Structured output with timestamps, log levels, and optional remote transport.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "logger",
+    "logging",
+    "pii",
+    "masking",
+    "redaction",
+    "security",
+    "gdpr",
+    "api-key",
+    "jwt",
+    "structured-logging",
+    "typescript"
+  ],
+  "author": "OmniFolio <engineering@omnifolio.app>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/omnifolioapp/safe-logger.git"
+  },
+  "homepage": "https://omnifolio.app",
+  "funding": "https://omnifolio.app",
+  "bugs": {
+    "url": "https://github.com/omnifolioapp/safe-logger/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  }
+}
